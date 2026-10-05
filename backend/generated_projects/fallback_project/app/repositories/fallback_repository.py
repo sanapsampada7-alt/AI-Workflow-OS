@@ -1,0 +1,2 @@
+class FallbackRepository:
+    pass
