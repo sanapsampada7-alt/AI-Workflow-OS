@@ -36,81 +36,77 @@ The generated artifacts are then built, validated, and exported as a runnable ZI
 
 \---
 
+Project Prompt
 
+&#x20;     |
 
-\## Project Architecture
+&#x20;     v
 
+Intent Analysis
 
+&#x20;     |
 
-```text
+&#x20;     v
 
-User
+Requirements Generation
 
-&#x20; │
+&#x20;     |
 
-&#x20; ▼
+&#x20;     v
 
-React Frontend
+Architecture Generation
 
-&#x20; │
+&#x20;     |
 
-&#x20; ▼
+&#x20;     v
 
-FastAPI Backend
+Workflow Generation
 
-&#x20; │
+&#x20;     |
 
-&#x20; ▼
+&#x20;     v
 
-AI Orchestrator
+Task Generation
 
-&#x20; │
+&#x20;     |
 
-&#x20; ├── Intent Agent
+&#x20;     v
 
-&#x20; ├── Requirements Agent
+Model Generation
 
-&#x20; ├── Architecture Agent
+&#x20;     |
 
-&#x20; ├── Workflow Agent
+&#x20;     v
 
-&#x20; ├── Task Agent
+Repository Generation
 
-&#x20; ├── Model Generator
+&#x20;     |
 
-&#x20; ├── Repository Generator
+&#x20;     v
 
-&#x20; ├── Service Generator
+Service Generation
 
-&#x20; └── API Generator
+&#x20;     |
 
-&#x20; │
+&#x20;     v
 
-&#x20; ▼
+API Generation
 
-Artifact Storage
+&#x20;     |
 
-&#x20; │
+&#x20;     v
 
-&#x20; ▼
+Build
 
-Project Build Engine
+&#x20;     |
 
-&#x20; │
+&#x20;     v
 
-&#x20; ▼
+Validation
 
-Project Validator
+&#x20;     |
 
-&#x20; │
-
-&#x20; ▼
+&#x20;     v
 
 ZIP Export
-
-&#x20; │
-
-&#x20; ▼
-
-Runnable Generated Application
 
